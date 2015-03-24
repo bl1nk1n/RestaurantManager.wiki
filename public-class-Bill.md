@@ -1,5 +1,4 @@
-##public class  
-#Bill
+##public class #Bill
 ###Overview  
 Creates a bill for the customer at the restaurant.
 ###Summary  
