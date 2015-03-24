@@ -25,48 +25,48 @@ Creates a bill for the customer at the restaurant.
 ###Bill\(FoodItem\[\] items\)  
 Creates a new bill object that holds all the data bout financial aspect of the meal.  
 Parameters  
-| **items** | The list of food items which are to be included in this bill. |  
+    **items**  The list of food items which are to be included in this bill.  
 ***  
 
 ***
 ###double subtotal\(\)  
 Totals the cost of all the items eaten and drank.  
 Return  
-Returns the subtotal of the bill.  
+    Returns the subtotal of the bill.  
 ***  
 
 ***
 ###double total\(\)  
 Totals the cost of subtotal with tax included.  
 Return  
-Returns the total of the bill.  
+    Returns the total of the bill.  
 ***  
 
 ***
 ###FoodItem\[\]  getOrders\(\)  
 Gets all the orders that are being put on this bill.  
 Return  
-Returns the list of all orders made by the selected chairs.  
+    Returns the list of all orders made by the selected chairs.  
 ***  
 
 ***
 ###double getSubtotal\(\)  
 Gets the cost of just the food items consumed.  
 Return  
-Returns the total of the food items' cost.  
+    Returns the total of the food items' cost.  
 ***  
 
 ***
 ###double getTotal\(\)  
 Gets the cost of all food items consumed with tax included.  
 Return  
-Returns the total of the bill including all items and tax.  
+    Returns the total of the bill including all items and tax.  
 ***  
 
 ***
 ###String toString\(\)  
 Returns the bill as a string.  
 Return  
-The bill, showing each item and its cost.  Then showing the  
-subtotal and total.  
+    The bill, showing each item and its cost.  Then showing the  
+    subtotal and total.  
 ***
