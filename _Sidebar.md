@@ -4,6 +4,6 @@
 * Model
   * [Bill](public class Bill)
   * [Chair](public class Chair)
-  * FoodItem
+  * [FoodItem](public class FoodItem)
   * [ProcessColor](public class ProcessColor)
   * [Table](public class Table)
