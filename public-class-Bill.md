@@ -14,7 +14,7 @@ Return | Stub | Description
 ------ | ---- | -----------
 double | [subtotal\(\)](#double-subtotal) | Totals the cost of all the items eaten and drank.  
 double | [total\(\)](#double-total) | Totals the cost of subtotal with tax included.  
-FoodItem\[\] | [getOrders\(\)](#fooditem-getorders) | Gets all the orders that are being put on this bill.  
+FoodItem\[\] | [getOrders\(\)](#fooditem--getorders) | Gets all the orders that are being put on this bill.  
 double | [getSubtotal\(\)](#double-getsubtotal) | Gets the cost of just the food items consumed.  
 double | [getTotal\(\)](#double-gettotal) | Gets the cost of all food items consumed with tax included.  
 String | [toString\(\)](#string-tostring) | Returns the bill as a string  
