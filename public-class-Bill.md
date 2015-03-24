@@ -24,9 +24,9 @@ Creates a bill for the customer at the restaurant.
 ***
 ###Bill\(FoodItem\[\] items\)  
 Creates a new bill object that holds all the data bout financial aspect of the meal.  
-| Parameters  |   |
-| ---------- | ---------------- |
-| **items**  | The list of food items which are to be included in this bill.  |  
+|                              Parameters                                   |
+| --------- | --------------------------------------------------------------|
+| **items** | The list of food items which are to be included in this bill. |  
 ***  
 
 ###double subtotal\(\)  
