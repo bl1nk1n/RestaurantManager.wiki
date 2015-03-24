@@ -3,9 +3,9 @@
 Creates a bill for the customer at the restaurant.
 ###Summary  
 **Public Constructors**  
-| Stub | Description |
-| :--- | :---------- |
-| [Bill\(FoodItem\[\] items\)](#billfooditem-items) | Creates a new bill object that holds all the data bout financial aspect of the meal. |  
+Stub | Description
+---- | -----------
+[Bill\(FoodItem\[\] items\)](#billfooditem-items) | Creates a new bill object that holds all the data about financial aspect of the meal.  
 
 **Public Methods**  
 -[double subtotal\(\)](#double-subtotal)  
