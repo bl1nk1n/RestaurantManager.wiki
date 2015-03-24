@@ -21,12 +21,13 @@ Creates a bill for the customer at the restaurant.
 -[String toString\(\)](#string-tostring)  
 --Returns the bill as a string  
 
-
+***
 ###Bill\(FoodItem\[\] items\)  
 Creates a new bill object that holds all the data bout financial aspect of the meal.  
-Parameters  
+|Parameters||
+|----------|----------------|
+|**items** |   The list of food items which are to be included in this bill.|  
 ***  
-**items**    The list of food items which are to be included in this bill.  
 
 ###double subtotal\(\)  
 Totals the cost of all the items eaten and drank.  
