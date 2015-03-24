@@ -1,7 +1,7 @@
 #public class Bill
-###Overview  
+##Overview  
 Creates a bill for the customer at the restaurant.
-###Summary  
+##Summary  
 **Public Constructors**  
 
 Stub | Description
@@ -19,6 +19,8 @@ double | [getSubtotal\(\)](#double-getsubtotal) | Gets the cost of just the food
 double | [getTotal\(\)](#double-gettotal) | Gets the cost of all food items consumed with tax included.  
 String | [toString\(\)](#string-tostring) | Returns the bill as a string  
 
+##Public Constructors
+
 ***
 ###Bill\(FoodItem\[\] items\)  
 Creates a new bill object that holds all the data bout financial aspect of the meal.  
@@ -26,6 +28,8 @@ Creates a new bill object that holds all the data bout financial aspect of the m
 Parameters  
 --**items**- The list of food items which are to be included in this bill.  
 ***  
+
+##Public Methods
 
 ***
 ###double subtotal\(\)  
