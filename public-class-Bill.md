@@ -17,7 +17,7 @@ double | [total](#double-total) | Totals the subtotal with tax included.
 FoodItem\[\] | [getOrders](#fooditem--getorders)\(\) | Gets all the orders that are being put on this Bill.  
 double | [getSubtotal](#double-getsubtotal)\(\) |Gets the cost of just the [FoodItems](public class FoodItem) consumed.  
 double | [getTotal](#double-gettotal)\(\) | Gets the cost of all [FoodItems](public class FoodItem) consumed with tax included.  
-String | [toString](#string-tostring)\(\) | Returns the bill as a string  
+String | [toString](#string-tostring)\(\) | Returns the Bill as a string  
 
 ##Public Constructors
 
