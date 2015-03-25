@@ -1,4 +1,6 @@
 #public class Bill
+Author: Samuel Hentschel (samh95)  
+Version: March 25, 2015  
 ##Overview  
 Creates a bill for the customer at the restaurant.
 ##Summary  
