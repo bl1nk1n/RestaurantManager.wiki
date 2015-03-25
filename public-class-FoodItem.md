@@ -1,4 +1,6 @@
 #public class FoodItem  
+Author: Samuel Hentschel (samh95)  
+Version: March 25, 2015  
 ##Overview  
 Creates a new food object. It provides the variables every subclass of FoodItem should instantiate and the methods all FoodItem objects should use.
 ##Summary  
