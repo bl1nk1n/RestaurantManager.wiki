@@ -2,70 +2,95 @@
 ##Overview  
 Creates a new food object. It provides the variables every subclass of FoodItem should instantiate and the methods all FoodItem objects should use.
 ##Summary  
+**Protected Fields**
+
+Type | Name | Description
+---- | ---- | -----------
+String | [name](#string-name) | A field to hold the name of the FoodItem.
+String | [ingredients](#string-ingredients) | A field to hold the ingredients in the FoodItem.
+double | [cost](#double-cost) | A field to hold the cost of the FoodItem.
+
 **Public Constructors**  
 
 Stub | Description
 ---- | -----------
-[FoodItem\(\)](#fooditem) | Creates a new food item and initializes every field to an empty value.
+[FoodItem\(\)](#fooditem) | Creates a new FoodItem and initializes every field to an empty value.
 
 **Public Methods**  
 
 Return | Stub | Description
 ------ | ---- | -----------
-String | [getName\(\)](#string-getname) | Gets the name of the food item.
-String | [getIngredients\(\)](#string-getingredients) | Gets the ingredients of the food item.
-double | [getCost\(\)](#double-getcost) | Gets the cost of the food item.
-String | [getNote\(\)](#string-getnote) | Gets the notes on the preparation of the food item.
+String | [getName\(\)](#string-getname) | Gets the name of the FoodItem.
+String | [getIngredients\(\)](#string-getingredients) | Gets the ingredients of the FoodItem.
+double | [getCost\(\)](#double-getcost) | Gets the cost of the FoodItem.
+String | [getNote\(\)](#string-getnote) | Gets the notes on the preparation of the FoodItem.
 void | [setNote\(String str\)](#void-setnotestring-str) | Sets the note to the specified string.
-long | [getTimeOrdered\(\)](#long-gettimeordered) | Returns the time the food item was ordered.
-void | [setTimeOrdered\(\)](#void-settimeordered) | Sets the time the food item was ordered.
-long | [getTimeStartedCooking\(\)](#long-gettimestartedcooking) | Gets the time the food started cooking.
-void | [setTimeStartedCooking\(\)](#void-settimestartedcooking) | Sets the time the food started cooking.
-long | [getTimeFinishedCooking\(\)](#long-gettimefinishedcooking) | Gets the time the food finished cooking.
-void | [setTimeFinishedCooking\(\)](#void-settimefinishedcooking) | Sets the time the food finished cooking.
-long | [getTimeDelivered\(\)](#long-gettimedelivered) | Gets the time the food was delivered.
-void | [setTimeDelivered\(\)](#void-settimedelivered) | Sets the time the food was delivered.
-String | [toString\(\)](#string-tostring) | Returns the food item as a string.  
+long | [getTimeOrdered\(\)](#long-gettimeordered) | Returns the time the FoodItem was ordered.
+void | [setTimeOrdered\(\)](#void-settimeordered) | Sets the time the FoodItem was ordered.
+long | [getTimeStartedCooking\(\)](#long-gettimestartedcooking) | Gets the time the FoodItem started cooking.
+void | [setTimeStartedCooking\(\)](#void-settimestartedcooking) | Sets the time the FoodItem started cooking.
+long | [getTimeFinishedCooking\(\)](#long-gettimefinishedcooking) | Gets the time the FoodItem finished cooking.
+void | [setTimeFinishedCooking\(\)](#void-settimefinishedcooking) | Sets the time the FoodItem finished cooking.
+long | [getTimeDelivered\(\)](#long-gettimedelivered) | Gets the time the FoodItem was delivered.
+void | [setTimeDelivered\(\)](#void-settimedelivered) | Sets the time the FoodItem was delivered.
+String | [toString\(\)](#string-tostring) | Returns the FoodItem as a string.  
+
+##Protected Fields  
+
+***
+###String name  
+A field to hold the name of the FoodItem.  
+***  
+
+***
+###String ingredients  
+A field to hold the ingredients in the FoodItem.  
+***  
+
+***
+###double cost  
+A field to hold the cost of the FoodItem.  
+***  
 
 ##Public Constructors  
 
 ***
 ###FoodItem\(\)  
-Creates a new food item and initializes every field to an empty value.  
+Creates a new FoodItem and initializes every field to an empty value.  
 ***  
 
 ##Public Methods
 
 ***
 ###String getName\(\)  
-Gets the name of the food item.  
+Gets the name of the FoodItem.  
 
 Return  
---Returns the name of the food item.
+--Returns the name of the FoodItem.
 ***  
 
 ***
 ###String getIngredients\(\)  
-Gets the ingredients of the food item.  
+Gets the ingredients of the FoodItem.  
 
 Return  
---Returns the ingredients in the food item.  
+--Returns the ingredients in the FoodItem.  
 ***  
 
 ***
 ###double getCost\(\)  
-Gets the cost of the food item.  
+Gets the cost of the FoodItem.  
 
 Return  
---Returns the cost of the food item.  
+--Returns the cost of the FoodItem.  
 ***  
 
 ***
 ###String getNote\(\)  
-Gets the notes on the preparation of the food item.  
+Gets the notes on the preparation of the FoodItem.  
 
 Return  
---Returns the note about preparation of the food item.  
+--Returns the note about preparation of the FoodItem.  
 ***  
 
 ***
@@ -78,59 +103,59 @@ Parameters
 
 ***
 ###long getTimeOrdered\(\)  
-Gets the time the food item was ordered.  
+Gets the time the FoodItem was ordered.  
 
 Return  
---Returns the time the food item was ordered.  
+--Returns the time the FoodItem was ordered.  
 ***  
 
 ***
 ###void setTimeOrdered\(\)  
-Sets the time the food item was ordered.  
+Sets the time the FoodItem was ordered.  
 ***  
 
 ***
 ###long getTimeStartedCooking\(\)  
-Gets the time the food started cooking.  
+Gets the time the FoodItem started cooking.  
 
 Return  
---Returns the time the food started cooking.  
+--Returns the time the FoodItem started cooking.  
 ***  
 
 ***
 ###void setTimeStartedCooking\(\)  
-Sets the time the food started cooking.  
+Sets the time the FoodItem started cooking.  
 ***  
 
 ***
 ###long getTimeFinishedCooking\(\)  
-Gets the time the food finished cooking.  
+Gets the time the FoodItem finished cooking.  
 
 Return  
---Returns the time the food finished cooking.  
+--Returns the time the FoodItem finished cooking.  
 ***  
 
 ***
 ###void setTimeFinishedCooking\(\)  
-Sets the time the food finished cooking.  
+Sets the time the FoodItem finished cooking.  
 ***  
 
 ***
 ###long getTimeDelivered\(\)  
-Gets the time the food was delivered.  
+Gets the time the FoodItem was delivered.  
 
 Return  
---Returns the time the food was delivered.  
+--Returns the time the FoodItem was delivered.  
 ***  
 
 ***
 ###void setTimeDelivered\(\)  
-Sets the time the food was delivered.  
+Sets the time the FoodItem was delivered.  
 ***  
 
 ***
 ###String toString\(\)  
-Returns the food item as a string.  
+Returns the FoodItem as a string.  
 
 Return  
 --Returns the food's name, cost, ingredients, and notes.  
