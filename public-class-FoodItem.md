@@ -14,26 +14,26 @@ double | [cost](#double-cost) | A field to hold the cost of the FoodItem.
 
 Stub | Description
 ---- | -----------
-[FoodItem\(\)](#fooditem) | Creates a new FoodItem and initializes every field to an empty value.
+[FoodItem](#fooditem)\(\) | Creates a new FoodItem and initializes every field to an empty value.
 
 **Public Methods**  
 
 Return | Stub | Description
 ------ | ---- | -----------
-String | [getName\(\)](#string-getname) | Gets the name of the FoodItem.
-String | [getIngredients\(\)](#string-getingredients) | Gets the ingredients of the FoodItem.
-double | [getCost\(\)](#double-getcost) | Gets the cost of the FoodItem.
-String | [getNote\(\)](#string-getnote) | Gets the notes on the preparation of the FoodItem.
-void | [setNote\(String str\)](#void-setnotestring-str) | Sets the note to the specified string.
-long | [getTimeOrdered\(\)](#long-gettimeordered) | Returns the time the FoodItem was ordered.
-void | [setTimeOrdered\(\)](#void-settimeordered) | Sets the time the FoodItem was ordered.
-long | [getTimeStartedCooking\(\)](#long-gettimestartedcooking) | Gets the time the FoodItem started cooking.
-void | [setTimeStartedCooking\(\)](#void-settimestartedcooking) | Sets the time the FoodItem started cooking.
-long | [getTimeFinishedCooking\(\)](#long-gettimefinishedcooking) | Gets the time the FoodItem finished cooking.
-void | [setTimeFinishedCooking\(\)](#void-settimefinishedcooking) | Sets the time the FoodItem finished cooking.
-long | [getTimeDelivered\(\)](#long-gettimedelivered) | Gets the time the FoodItem was delivered.
-void | [setTimeDelivered\(\)](#void-settimedelivered) | Sets the time the FoodItem was delivered.
-String | [toString\(\)](#string-tostring) | Returns the FoodItem as a string.  
+String | [getName](#string-getname)\(\) | Gets the name of the FoodItem.
+String | [getIngredients](#string-getingredients)\(\) | Gets the ingredients of the FoodItem.
+double | [getCost](#double-getcost)\(\) | Gets the cost of the FoodItem.
+String | [getNote](#string-getnote)\(\) | Gets the notes on the preparation of the FoodItem.
+void | [setNote](#void-setnotestring-str)\(String str\) | Sets the note to the specified string.
+long | [getTimeOrdered](#long-gettimeordered)\(\) | Returns the time the FoodItem was ordered.
+void | [setTimeOrdered](#void-settimeordered)\(\) | Sets the time the FoodItem was ordered.
+long | [getTimeStartedCooking](#long-gettimestartedcooking)\(\) | Gets the time the FoodItem started cooking.
+void | [setTimeStartedCooking](#void-settimestartedcooking)\(\) | Sets the time the FoodItem started cooking.
+long | [getTimeFinishedCooking](#long-gettimefinishedcooking)\(\) | Gets the time the FoodItem finished cooking.
+void | [setTimeFinishedCooking](#void-settimefinishedcooking)\(\) | Sets the time the FoodItem finished cooking.
+long | [getTimeDelivered](#long-gettimedelivered)\(\) | Gets the time the FoodItem was delivered.
+void | [setTimeDelivered](#void-settimedelivered)\(\) | Sets the time the FoodItem was delivered.
+String | [toString](#string-tostring)\(\) | Returns the FoodItem as a string.  
 
 ##Protected Fields  
 
