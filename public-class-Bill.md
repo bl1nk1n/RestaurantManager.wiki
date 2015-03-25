@@ -48,7 +48,7 @@ Return
 ***  
 
 ***
-###FoodItem\[\]  getOrders\(\)  
+###[FoodItem](public class FoodItem)\[\]  getOrders\(\)  
 Gets all the orders that are being put on this Bill.  
 
 Return  
