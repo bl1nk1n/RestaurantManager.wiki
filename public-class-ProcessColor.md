@@ -1,4 +1,6 @@
 #public class ProcessColor  
+Author: Samuel Hentschel (samh95)  
+Version: March 25, 2015  
 ##Overview  
 Associates the step of the process with the color being used to represent it. These will be used to color code the tables, chairs and orders.
 ##Summary  
