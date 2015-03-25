@@ -6,18 +6,18 @@ Creates a bill for the customer at the restaurant.
 
 Stub | Description
 ---- | -----------
-[Bill\([FoodItem](public class FoodItem)\[\] items\)](#billfooditem-items) | Creates a new Bill object that holds all the data about the financial aspect of the meal.  
+[Bill](#billfooditem-items)\([FoodItem](public class FoodItem)\[\] items\) | Creates a new Bill object that holds all the data about the financial aspect of the meal.  
 
 **Public Methods**  
 
 Return | Stub | Description
 ------ | ---- | -----------
-double | [subtotal\(\)](#double-subtotal) | Totals the cost of all the [FoodItems](public class FoodItem) in this Bill.  
-double | [total\(\)](#double-total) | Totals the subtotal with tax included.  
-FoodItem\[\] | [getOrders\(\)](#fooditem--getorders) | Gets all the orders that are being put on this Bill.  
-double | [getSubtotal\(\)](#double-getsubtotal) |Gets the cost of just the [FoodItems](public class FoodItem) consumed.  
-double | [getTotal\(\)](#double-gettotal) | Gets the cost of all [FoodItems](public class FoodItem) consumed with tax included.  
-String | [toString\(\)](#string-tostring) | Returns the bill as a string  
+double | [subtotal](#double-subtotal)\(\) | Totals the cost of all the [FoodItems](public class FoodItem) in this Bill.  
+double | [total](#double-total) | Totals the subtotal with tax included.  
+FoodItem\[\] | [getOrders](#fooditem--getorders)\(\) | Gets all the orders that are being put on this Bill.  
+double | [getSubtotal](#double-getsubtotal)\(\) |Gets the cost of just the [FoodItems](public class FoodItem) consumed.  
+double | [getTotal](#double-gettotal)\(\) | Gets the cost of all [FoodItems](public class FoodItem) consumed with tax included.  
+String | [toString](#string-tostring)\(\) | Returns the bill as a string  
 
 ##Public Constructors
 
