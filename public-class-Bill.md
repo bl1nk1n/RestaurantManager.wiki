@@ -6,34 +6,34 @@ Creates a bill for the customer at the restaurant.
 
 Stub | Description
 ---- | -----------
-[Bill\(FoodItem\[\] items\)](#billfooditem-items) | Creates a new Bill object that holds all the data about the financial aspect of the meal.  
+[Bill\([FoodItem](public class FoodItem)\[\] items\)](#billfooditem-items) | Creates a new Bill object that holds all the data about the financial aspect of the meal.  
 
 **Public Methods**  
 
 Return | Stub | Description
 ------ | ---- | -----------
-double | [subtotal\(\)](#double-subtotal) | Totals the cost of all the FoodItems in this Bill.  
+double | [subtotal\(\)](#double-subtotal) | Totals the cost of all the [FoodItems](public class FoodItem) in this Bill.  
 double | [total\(\)](#double-total) | Totals the subtotal with tax included.  
 FoodItem\[\] | [getOrders\(\)](#fooditem--getorders) | Gets all the orders that are being put on this Bill.  
-double | [getSubtotal\(\)](#double-getsubtotal) |Gets the cost of just the food items consumed.  
-double | [getTotal\(\)](#double-gettotal) | Gets the cost of all FoodItems consumed with tax included.  
+double | [getSubtotal\(\)](#double-getsubtotal) |Gets the cost of just the [FoodItems](public class FoodItem) consumed.  
+double | [getTotal\(\)](#double-gettotal) | Gets the cost of all [FoodItems](public class FoodItem) consumed with tax included.  
 String | [toString\(\)](#string-tostring) | Returns the bill as a string  
 
 ##Public Constructors
 
 ***
-###Bill\(FoodItem\[\] items\)  
+###Bill\([FoodItem](public class FoodItem)\[\] items\)  
 Creates a new Bill object that holds all the data about the financial aspect of the meal. 
 
 Parameters  
---**items**- The list of FoodItems which are to be included in this bill.
+--**items**- The list of [FoodItems](public class FoodItem) which are to be included in this bill.
 ***  
 
 ##Public Methods
 
 ***
 ###double subtotal\(\)  
-Totals the cost of all the FoodItems in this Bill.  
+Totals the cost of all the [FoodItems](public class FoodItem) in this Bill.  
 
 Return  
 --Returns the subtotal used by this Bill.   
@@ -57,7 +57,7 @@ Return
 
 ***
 ###double getSubtotal\(\)  
-Gets the cost of just the food items consumed.  
+Gets the cost of just the [FoodItems](public class FoodItem) consumed.  
 
 Return  
 --Returns the subtotal of the Bill.  
@@ -65,7 +65,7 @@ Return
 
 ***
 ###double getTotal\(\)  
-Gets the cost of all FoodItems consumed with tax included.  
+Gets the cost of all [FoodItems](public class FoodItem) consumed with tax included.  
 
 Return  
 --Returns the total of the Bill.  
