@@ -26,7 +26,7 @@ String | [toString](#string-tostring)\(\) | Returns the Bill as a string
 Creates a new Bill object that holds all the data about the financial aspect of the meal. 
 
 Parameters  
---**items**- The list of [FoodItems](public class FoodItem) which are to be included in this bill.
+--**items**- The list of [FoodItems](public class FoodItem) which are to be included in this Bill.
 ***  
 
 ##Public Methods
@@ -76,5 +76,5 @@ Return
 Returns the bill as a string.  
 
 Return  
---The bill, showing each item and its cost.  Then showing the subtotal and total.  
+--The Bill, showing each item and its cost.  Then showing the subtotal and total.  
 ***
