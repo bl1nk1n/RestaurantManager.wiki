@@ -1,4 +1,6 @@
 #public class Table  
+Author: Samuel Hentschel (samh95)  
+Version: March 25, 2015  
 ##Overview  
 Creates a new table which holds the chairs and the specific table time data.  
 ##Summary  
